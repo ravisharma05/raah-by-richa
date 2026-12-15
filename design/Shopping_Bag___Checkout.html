@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag &amp; Checkout — Raah by Richa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="65921c1f696e672c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#D4AF63',
+        'on-gold': '#261900',
+        'maroon-deep': '#380B16',
+        'on-maroon-deep': '#FFF8F7',
+        'success': '#1B6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4E0',
+        'on-success-container': '#0B3D22',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0C7',
+        'on-warning-container': '#4A2E00',
+        'light-primary': '#2C000B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A101E',
+        'light-on-primary-container': '#FFECED',
+        'light-secondary': '#B90B59',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E0',
+        'light-on-secondary-container': '#590027',
+        'light-tertiary': '#7A5909',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD6',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#211A1B',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E5D7D7',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#F9EAEB',
+        'light-surface-container-high': '#F3E5E5',
+        'light-surface-container-highest': '#EEDFE0',
+        'light-on-surface': '#211A1B',
+        'light-surface-variant': '#F5DDDF',
+        'light-on-surface-variant': '#534344',
+        'light-outline': '#857274',
+        'light-outline-variant': '#D8C1C3',
+        'light-inverse-surface': '#372E2F',
+        'light-inverse-on-surface': '#FCEDEE',
+        'light-inverse-primary': '#FFB2BC',
+        'dark-primary': '#FFB2BC',
+        'dark-on-primary': '#581B28',
+        'dark-primary-container': '#4A101E',
+        'dark-on-primary-container': '#FFECED',
+        'dark-secondary': '#FFB1C4',
+        'dark-on-secondary': '#66002D',
+        'dark-secondary-container': '#8F0043',
+        'dark-on-secondary-container': '#FFD9E0',
+        'dark-tertiary': '#ECC06A',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#5D4200',
+        'dark-on-tertiary-container': '#FFEFD6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#181212',
+        'dark-on-background': '#EEDFE0',
+        'dark-surface': '#181212',
+        'dark-surface-dim': '#181212',
+        'dark-surface-bright': '#403738',
+        'dark-surface-container-lowest': '#130D0D',
+        'dark-surface-container-low': '#211A1B',
+        'dark-surface-container': '#251E1E',
+        'dark-surface-container-high': '#302829',
+        'dark-surface-container-highest': '#3B3333',
+        'dark-on-surface': '#EEDFE0',
+        'dark-surface-variant': '#534344',
+        'dark-on-surface-variant': '#D8C1C3',
+        'dark-outline': '#A08C8E',
+        'dark-outline-variant': '#534344',
+        'dark-inverse-surface': '#EEDFE0',
+        'dark-inverse-on-surface': '#372E2F',
+        'dark-inverse-primary': '#914855',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-maroon-deep text-on-maroon-deep font-body min-h-screen flex flex-col">
+
+  <!-- Task Flow Contextual Header with Poster Logo -->
+  <header class="bg-maroon-deep border-b border-gold">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <a href="../storefront/OnlineStorefront.html" class="inline-flex items-center gap-2 font-label text-label-lg text-gold hover:opacity-85 transition-opacity duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Back to Storefront</span>
+      </a>
+
+      <a href="../storefront/OnlineStorefront.html" aria-label="Raah by Richa">
+        <svg viewBox="0 0 180 68" class="h-10 w-auto" role="img" aria-label="Raah by Richa logo">
+          <path d="M56 54 C 12 62, 6 24, 28 12 C 42 4, 58 10, 62 20" fill="none" stroke="#D4AF63" stroke-width="1.8" stroke-linecap="round"></path>
+          <path d="M58 54 C 82 58, 128 56, 152 46" fill="none" stroke="#D4AF63" stroke-width="1.6" stroke-linecap="round"></path>
+          <circle cx="154" cy="45" r="2.5" fill="#D4AF63"></circle>
+          <line x1="62" y1="12" x2="62" y2="52" stroke="#FFF8F7" stroke-width="2.2" stroke-linecap="round"></line>
+          <ellipse cx="62" cy="17" rx="1.6" ry="3.5" fill="#380B16" stroke="#FFF8F7" stroke-width="1.2"></ellipse>
+          <text x="26" y="46" fill="#D4AF63" font-family="Playfair Display, serif" font-size="30" font-weight="600">र</text>
+          <text x="70" y="45" fill="#FFF8F7" font-family="Playfair Display, serif" font-size="34" font-weight="700">ah</text>
+          <text x="86" y="64" text-anchor="middle" fill="#D4AF63" font-family="Raleway, sans-serif" font-size="9" font-weight="600" letter-spacing="4">BY RICHA</text>
+        </svg>
+      </a>
+
+      <a href="../admin-dashboard/AdminControlDashboard.html" class="font-label text-label-md text-gold hover:opacity-85">
+        <span data-design-text-token="label-md">Admin Control</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-10">
+    <div class="mb-8">
+      <h1 class="font-headline text-headline-lg text-gold" data-design-text-token="headline-lg">Complete Your Order</h1>
+      <p class="font-body text-body-md text-on-maroon-deep opacity-85" data-design-text-token="body-md">Review your selected styles, apply your active boutique offer, and confirm delivery.</p>
+    </div>
+
+    <!-- Order Confirmation Banner (Hidden until placed) -->
+    <div id="order-confirmation" hidden class="mb-8 rounded-md border border-gold bg-success-container text-on-success-container p-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+        <div>
+          <h2 class="font-headline text-headline-sm" data-design-text-token="headline-sm">Order Confirmed! Thank you for shopping with Raah by Richa.</h2>
+          <p id="confirm-order-id" class="font-body text-body-md tabular-nums" data-design-text-token="body-md">Order #RBR-2049 is now visible in the Admin Control Dashboard.</p>
+        </div>
+      </div>
+      <a href="../track-order/TrackOrder.html" class="rounded-full bg-success text-on-success px-5 py-2.5 font-label text-label-md">
+        <span data-design-text-token="label-md">Track Order</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Delivery & Payment Form -->
+      <section class="lg:col-span-7 rounded-md border border-gold bg-light-primary-container p-6 flex flex-col gap-6">
+        <h2 class="font-headline text-headline-sm text-gold" data-design-text-token="headline-sm">Delivery Details</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-maroon-deep">Full name</span>
+            <input id="cust-name" type="text" value="Ananya Mehta" class="w-full rounded border border-gold bg-maroon-deep px-3.5 py-2.5 font-body text-body-md text-on-maroon-deep focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-maroon-deep">WhatsApp / Phone</span>
+            <input id="cust-phone" type="tel" value="+91 98250 44120" class="w-full rounded border border-gold bg-maroon-deep px-3.5 py-2.5 font-body text-body-md text-on-maroon-deep tabular-nums focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+          </label>
+        </div>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-maroon-deep">Delivery address</span>
+          <input id="cust-address" type="text" value="14 Kalawad Road, Near KKV Chowk, Rajkot 360005" class="w-full rounded border border-gold bg-maroon-deep px-3.5 py-2.5 font-body text-body-md text-on-maroon-deep focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+        </label>
+
+        <div class="flex flex-col gap-3 pt-2 border-t border-gold">
+          <h3 class="font-title text-title-md text-gold" data-design-text-token="title-md">Fulfillment &amp; Payment</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3 rounded-md border border-gold bg-maroon-deep p-3.5 cursor-pointer">
+              <input type="radio" name="paymode" value="UPI / Online" checked class="text-light-secondary focus:ring-light-secondary">
+              <div>
+                <span class="block font-label text-label-lg text-on-maroon-deep">UPI / Card Online</span>
+                <span class="block font-body text-body-md text-gold">Instant confirmation</span>
+              </div>
+            </label>
+            <label class="flex items-center gap-3 rounded-md border border-gold bg-maroon-deep p-3.5 cursor-pointer">
+              <input type="radio" name="paymode" value="Rajkot Store Pickup" class="text-light-secondary focus:ring-light-secondary">
+              <div>
+                <span class="block font-label text-label-lg text-on-maroon-deep">Try &amp; Pay at Rajkot Store</span>
+                <span class="block font-body text-body-md text-gold">Panchwati Main Road</span>
+              </div>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Order Summary & Offer Application -->
+      <aside class="lg:col-span-5 rounded-md border border-gold bg-light-primary-container p-6 flex flex-col gap-5">
+        <h2 class="font-headline text-headline-sm text-gold" data-design-text-token="headline-sm">Order Summary</h2>
+
+        <div id="checkout-items" class="flex flex-col gap-3">
+          <!-- Populated by script -->
+        </div>
+
+        <!-- Promo Code Box -->
+        <div class="rounded-md bg-maroon-deep border border-dashed border-gold p-4 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-gold" data-design-text-token="label-md">Active Offer</span>
+            <span id="promo-status-badge" class="rounded-full bg-success-container text-on-success-container px-2.5 py-0.5 font-label text-label-md">INSTA13 Applied</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <input id="promo-input" type="text" value="INSTA13" class="flex-1 rounded border border-gold bg-light-primary-container px-3 py-2 font-mono text-mono-md text-on-maroon-deep uppercase">
+            <button type="button" onclick="applyPromo()" class="rounded-full bg-gold text-on-gold px-4 py-2 font-label text-label-md hover:opacity-90">
+              <span data-design-text-token="label-md">Apply</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2 pt-3 border-t border-gold">
+          <div class="flex items-center justify-between font-body text-body-md text-on-maroon-deep opacity-85">
+            <span>Bag Subtotal</span>
+            <span id="sum-subtotal" class="tabular-nums">₹0</span>
+          </div>
+          <div class="flex items-center justify-between font-body text-body-md text-gold">
+            <span id="sum-discount-label">Offer Discount (13%)</span>
+            <span id="sum-discount" class="tabular-nums">-₹0</span>
+          </div>
+          <div class="flex items-center justify-between font-body text-body-md text-on-maroon-deep opacity-85">
+            <span>Shipping</span>
+            <span class="text-gold">Free</span>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-gold">
+            <span class="font-title text-title-lg text-on-maroon-deep">Total Payable</span>
+            <span id="sum-total" class="font-headline text-headline-md text-gold tabular-nums">₹0</span>
+          </div>
+        </div>
+
+        <button type="button" onclick="placeOrder()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary text-light-on-secondary px-6 py-3.5 font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="place-order-label" data-design-text-token="label-lg">Place Order</span>
+        </button>
+      </aside>
+    </div>
+  </main>
+
+  <script data-stitch-original-script="2cb3472b80980300===../../images/prod_coord_maroon.jpg|||91b7df0a4ae6fca3===../../images/prod_western_magenta.jpg">
+    let appliedDiscountPct = 13;
+
+    function safeGet(key, fallback) {
+      try {
+        const val = localStorage.getItem(key);
+        return val ? JSON.parse(val) : fallback;
+      } catch (e) { return fallback; }
+    }
+    function safeSet(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    function getBag() {
+      return safeGet('raah_bag', [
+        { id: 'RBR-C01', name: 'Rajkot Maroon Tailored Co-ord Set', price: 2199, size: 'M', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA2pD_YvY1TztGafJG87pltB1_rztfXEbJNYeP5J_7F37QyZyZcAFdF28noP9gRt4U2aMUFGBtrq35tW0NHIsJ1F0A8X6rVKm2kkvfASChbbvJ40p6qOYvyqSEdYhiIsI66pbMtwibljoYHcPx8iXutfkxRQ9Sgkqi7Q7fq3uuwJYMlxfkgbTK2Eeryd0Qdpzx0JhFznr7iII3AeoWFCyL7cIhqZJHw35jyon4iN3pNid6ICO0YT8ZxXL4' },
+        { id: 'RBR-W02', name: 'Bold Magenta Pleated Midi Dress', price: 1899, size: 'L', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBBsrD8UhLHgmwc3KeEHhnpxOuE6XWahnZGkvge0837Mv1f8eZtcGqs8KGliux8lpKRbi_oOX4XoZr0Y9SRnPu2p_jqJEnoTOrA5hwft7ue5Hcaz2fipUNNaE-hT7QbzbPjMpDyRom-OrYNl8BwhZElCX88sF4DPmSkSe4j1PaUvjDBicwj9K1eoRi304hOJAFbD5mFy_yg0K82C1rzWcoSQYNVtCvNqHmEdPckxGLLwcKtS4P6OTdTVoBbEXkD' }
+      ]);
+    }
+
+    function applyPromo() {
+      const code = (document.getElementById('promo-input').value || '').trim().toUpperCase();
+      const offers = safeGet('raah_offers', [
+        { id: 'OFF-1', title: 'EXTRA 13% OFF · INSTA FAM SPECIAL', code: 'INSTA13', discount: 13, active: true }
+      ]);
+      const match = offers.find(o => o.active && o.code.toUpperCase() === code && o.discount > 0);
+      const badge = document.getElementById('promo-status-badge');
+      if (match) {
+        appliedDiscountPct = match.discount;
+        badge.textContent = `${match.code} Applied`;
+        badge.className = 'rounded-full bg-success-container text-on-success-container px-2.5 py-0.5 font-label text-label-md';
+      } else {
+        appliedDiscountPct = 0;
+        badge.textContent = 'No active code';
+        badge.className = 'rounded-full bg-warning-container text-on-warning-container px-2.5 py-0.5 font-label text-label-md';
+      }
+      renderSummary();
+    }
+
+    function renderSummary() {
+      const bag = getBag();
+      const list = document.getElementById('checkout-items');
+      list.innerHTML = bag.map(item => `
+        <div class="flex items-center justify-between gap-3 pb-3 border-b border-gold">
+          <div class="flex items-center gap-3">
+            <img src="${item.img}" alt="${item.name}" class="w-12 h-14 object-cover rounded">
+            <div>
+              <p class="font-title text-title-md text-on-maroon-deep leading-snug">${item.name}</p>
+              <p class="font-label text-label-md text-gold">Size ${item.size} · Qty ${item.qty}</p>
+            </div>
+          </div>
+          <span class="font-label text-label-lg text-on-maroon-deep tabular-nums">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+        </div>
+      `).join('');
+
+      const subtotal = bag.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = Math.round(subtotal * (appliedDiscountPct / 100));
+      const total = subtotal - discount;
+
+      document.getElementById('sum-subtotal').textContent = '₹' + subtotal.toLocaleString('en-IN');
+      document.getElementById('sum-discount-label').textContent = `Offer Discount (${appliedDiscountPct}%)`;
+      document.getElementById('sum-discount').textContent = '-₹' + discount.toLocaleString('en-IN');
+      document.getElementById('sum-total').textContent = '₹' + total.toLocaleString('en-IN');
+      document.getElementById('place-order-label').textContent = `Place Order · ₹${total.toLocaleString('en-IN')}`;
+    }
+
+    function placeOrder() {
+      const bag = getBag();
+      if (bag.length === 0) return;
+      const subtotal = bag.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = Math.round(subtotal * (appliedDiscountPct / 100));
+      const total = subtotal - discount;
+      const orderId = 'RBR-' + (2049 + Math.floor(Math.random() * 90));
+      const customer = document.getElementById('cust-name').value || 'Customer';
+
+      const orders = safeGet('raah_orders', []);
+      orders.unshift({
+        id: orderId,
+        customer,
+        items: bag.map(i => `${i.name} (${i.size})`).join(', '),
+        units: bag.reduce((s, i) => s + i.qty, 0),
+        total,
+        status: 'New Order',
+        time: 'Just now'
+      });
+      safeSet('raah_orders', orders);
+      document.getElementById('confirm-order-id').textContent = `Order #${orderId} for ₹${total.toLocaleString('en-IN')} is confirmed and synced to the Admin Control Dashboard.`;
+      document.getElementById('order-confirmation').hidden = false;
+    }
+
+    renderSummary();
+  </script>
+
+
+</body></html>

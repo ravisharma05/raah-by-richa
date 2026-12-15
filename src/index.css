@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D4AF63;
+  --color-on-gold: #261900;
+  --color-maroon-deep: #380B16;
+  --color-on-maroon-deep: #FFF8F7;
+  --color-success: #1B6E43;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F4E0;
+  --color-on-success-container: #0B3D22;
+  --color-warning: #9A6700;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFF0C7;
+  --color-on-warning-container: #4A2E00;
+  --color-light-primary: #2C000B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #4A101E;
+  --color-light-on-primary-container: #FFECED;
+  --color-light-secondary: #B90B59;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFD9E0;
+  --color-light-on-secondary-container: #590027;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-outline: #857274;
+  --color-light-error: #BA1A1A;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 3.375rem;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.875rem;
+
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.625rem;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--letter-spacing: 0.1px;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--letter-spacing: 0.1px;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.2px;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.4px;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.5px;
+
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.125rem;
+  --text-mono-md--letter-spacing: 0.5px;
+}
+
+@layer base {
+  html {
+    background-color: #380B16;
+    color: #FFF8F7;
+  }
+
+  body {
+    font-family: "Raleway", system-ui, sans-serif;
+    background-color: #380B16;
+    color: #FFF8F7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #D4AF63;
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

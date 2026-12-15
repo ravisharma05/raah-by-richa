@@ -1,0 +1,6 @@
+{
+  "name": "Raah by Richa",
+  "description": "Women's fast fashion boutique storefront, product detail, checkout, order tracking, and admin control dashboard for Raah by Richa in Rajkot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
